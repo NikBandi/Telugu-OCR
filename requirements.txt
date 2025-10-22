@@ -1,0 +1,6 @@
+Flask
+pytesseract
+opencv-python
+googletrans==4.0.0-rc1
+Werkzeug
+gunicorn
